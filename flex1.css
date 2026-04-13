@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* flex direction row*/
+.box1{
+    display: flex;
+    border: 2px solid black;
+    height: 200px;
+    margin-top: 2rem;
+    gap :16px;
+    justify-content: center;
+    align-items: center;
+
+}
+.box1 div{
+    width: 50px;
+    height: 50px;
+    background: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* flex direction column*/
+.box2{
+    display: flex;
+    flex-direction: column;
+    border: 5px solid black;
+    background-color: blue;
+    border-radius: 1rem;
+    height: 300px;
+    padding: 2rem;
+    margin: 2rem;
+    margin-top: 2rem;
+    gap :16px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+.box2 div{
+    width: 100px;
+    height: 100px;
+    background: brown;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

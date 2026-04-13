@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+} 
+
+
+    
+.box {
+    border: 2px solid black;
+    height: 50px;
+    background-color: rgb(255, 187, 0);
+    margin: 1rem;
+    position: relative;
+}
+.box span:nth-child(1) {
+    background-color: blue;
+    color: white;
+    position: absolute;
+    left: 0;
+    bottom: 10px;
+}
+
+.box span:nth-child(2) {
+    background-color: blue;
+    color: white;
+    position: absolute;
+    right: 0;
+    bottom: 10px
+}
+
+.span1{
+    border: 2px solid blue;
+    padding: 0.5rem 0.5rem;
+    border-radius: 10rem;
+
+}
+.span2{
+    border: 2px solid blue;
+    padding: 0.5rem 0.5rem;
+    border-radius: 10rem;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+}
+
+.box2 {
+    border: 2px solid black;
+    height: 300px;
+    margin: 10px;
+    position: relative;
+}
+
+.box2 div {
+    width: 100px;
+    height: 50px;
+}
+
+.box2 div:nth-child(1) {
+    background-color: blue;
+    color: white;
+    position: absolute;
+    right: 0;
+    bottom: 10px;
+}
+
+.box2 div:nth-child(2) {
+    background-color: gold;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+.box2 div:nth-child(3) {
+    background-color: brown;
+    color: white;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 3;
+}
